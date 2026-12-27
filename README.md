@@ -27,4 +27,3 @@ A structured collection of data manipulation and analysis notebooks focusing on 
 
 1. Python
 2. Pandas (Data manipulation and structuring)
-3. Jupyter Notebook / Google Colab (Interactive development environment)
