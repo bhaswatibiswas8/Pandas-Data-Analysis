@@ -2,7 +2,10 @@
 
 > ## Author : Bhaswati Biswas
 
+
 A structured collection of data manipulation and analysis notebooks focusing on DataFrame operations, data cleaning, aggregation, and relational merging using Python and Pandas.
+
+
 
 ## Repository Contents
 
@@ -17,6 +20,7 @@ A structured collection of data manipulation and analysis notebooks focusing on 
 5. `data_types_and_missing_values.ipynb` : Data type inspection and conversion (`dtypes`, `astype()`), along with handling missing or null entries (`isnull()`, `fillna()`, `replace()`).
 
 6. `renaming_and_combining.ipynb` : Modifying column labels and index axes (`rename()`, `rename_axis()`) and combining relational datasets using `concat()` and `join()`.
+
 
 
 > ## Tools & Libraries
